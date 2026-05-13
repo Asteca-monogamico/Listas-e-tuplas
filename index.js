@@ -19,3 +19,13 @@ for (let n of dezNumeros) {
     if (n > maior) maior = n;
 }
 console.log ("número maior:", maior);
+
+
+//Agora criação de tuplas.
+
+const aluno = ("João vitor", 16, "67° ano A");
+
+console.log ("---informações do aluno---");
+console.log ("nome:",  aluno [0])
+console.log ("idade:", aluno [1])
+console.log ("Turma:", aluno [2])
