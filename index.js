@@ -1,3 +1,21 @@
-// run `node index.js` in the terminal
+// 1 - Usando arrays para fazer uma lista.
+const frutas = ["Maçã", "Banana", "Manga", "Uva", "Abacaxi"];
+console.log("Lista:", frutas);
+console.log("Primeira:", frutas[0]);
+console.log("Última:", frutas[frutas.length - 1]);
 
-console.log(`Hello Node.js v${process.versions.node}!`);
+// 2 - Fazer a soma de 6 Números
+const numeros = [10, 20, 30, 40, 50, 60];
+let soma = 0;
+for (let n of numeros) {
+    soma += n;
+}
+console.log("Soma total:", soma);
+
+// 3 - fazer a soma de 10 números inteiros 
+const dezNumeros = [5, 12, 88, 21, 45, 67, 3, 99, 10, 54];
+let maior = dezNumeros[0];
+for (let n of dezNumeros) {
+    if (n > maior) maior = n;
+}
+console.log ("número maior:", maior);
