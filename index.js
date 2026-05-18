@@ -29,3 +29,9 @@ console.log ("---informações do aluno---");
 console.log ("nome:",  aluno [0])
 console.log ("idade:", aluno [1])
 console.log ("Turma:", aluno [2])
+
+//---2-tupla de produto---
+const produto = ["teclado gamer", 1500, 15];
+
+//Criando um frase organizada 
+console.log (`\n0 produto ${produto[0]} custa R$ ${produto[1]} e temos ${produto[2]} unidade em estoque.`);
