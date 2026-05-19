@@ -23,7 +23,7 @@ console.log ("número maior:", maior);
 
 //Agora criação de tuplas.
 
-const aluno = ("João vitor", 16, "67° ano A");
+const aluno = ("João vitor", 16, "3 ano A");
 
 console.log ("---informações do aluno---");
 console.log ("nome:",  aluno [0])
@@ -41,7 +41,7 @@ console.log (`\n0 produto ${produto[0]} custa R$ ${produto[1]} e temos ${produto
 const filmes = [
     ["feliz ano novo de novo", 2023, "comédia"],
     ["emogi o filme", 2019, "drama"],
-    ["tudo pelo poopstar", 2019, "comédia"]
+    ["tudo pelo poopstar", 2019, "assasinato"]
 ];
 
 console.log ("\n---listas de filmes---");
