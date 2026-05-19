@@ -35,3 +35,16 @@ const produto = ["teclado gamer", 1500, 15];
 
 //Criando um frase organizada 
 console.log (`\n0 produto ${produto[0]} custa R$ ${produto[1]} e temos ${produto[2]} unidade em estoque.`);
+
+//Fazer uma lista de filmes
+ 
+const filmes = [
+    ["feliz ano novo de novo", 2023, "comédia"],
+    ["emogi o filme", 2019, "drama"],
+    ["tudo pelo poopstar", 2019, "comédia"]
+];
+
+console.log ("\n---listas de filmes---");
+for (let filme of filmes) {
+    console.log (`filme: ${filmes [0]} (${filme [1]}) - Gênero: ${filme [2]}`);
+}
